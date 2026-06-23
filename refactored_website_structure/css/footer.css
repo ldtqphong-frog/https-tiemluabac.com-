@@ -1,0 +1,7 @@
+
+footer{
+    background:var(--dark);
+    color:rgba(255,255,255,.55);
+    text-align:center;
+    padding:50px 80px 36px;
+}

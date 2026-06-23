@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DanhSachKe.vcxproj" Id="311712dc-5515-4ba5-9b05-97d4969e0b95" />
+</Solution>

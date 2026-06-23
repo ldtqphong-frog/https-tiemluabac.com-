@@ -1,0 +1,74 @@
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index:100;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    height:68px;
+    padding:0 48px;
+
+    background:rgba(255,255,255,.97);
+    backdrop-filter:blur(8px);
+
+    border-bottom:1px solid rgba(0,0,0,.06);
+}
+
+.nav-logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:17px;
+    font-weight:600;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+}
+
+.nav-links{
+    display:flex;
+    gap:36px;
+    list-style:none;
+    align-items:center;
+}
+
+.nav-links a{
+    position:relative;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--dark);
+}
+
+.nav-links a.active,
+.nav-links a:hover{
+    color:var(--gold);
+}
+
+.nav-links a.active::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-10px;
+    width:100%;
+    height:1.5px;
+    background:var(--gold);
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-wrap:wrap;
+        height:auto;
+        padding:14px 20px;
+    }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <form action="register.php" name="fmt" method="post">
+
+        Username:
+        <input type="text" name="txt_user" id="txt_user">
+        <span id="err1"></span> Password:
+        <input type="password" name="txt_pwd" id="txt_pwd">
+        <span id="err2"></span> Gender:
+        <input type="radio" name="gender" value="Nam">Nam
+
+        <input type="radio" name="gender" value="Nữ">Nữ
+        <span id="err3"></span>
+
+        <input type="button" value="Register" onclick="F10()">
+
+    </form>
+
+    <script>
+        function F10() {
+            var user = document.getElementById("txt_user").value;
+            var pwd = document.getElementById("txt_pwd").value;
+            if (user == "") {
+                document.getElementById("err1").innerHTML = "Username không được bỏ trống!"
+            } else {
+                document.getElementById("err1").innerHTML = "";
+            }
+            if (pwd == "") {
+                document.getElementById("err2").innerHTML = "PassWord không được bỏ trống!"
+            } else {
+                document.getElementById("err2").innerHTML = "";
+            }
+            var gender = document.getElementsByName("gender");
+            var check = false;
+
+            for (var i = 0; i < gender.length; i++) {
+                if (gender[i].checked) {
+                    check = true;
+                    break;
+                }
+            }
+            if (!check) {
+                document.getElementById("err3").innerHTML = "Chọn Giới Tính";
+            } else {
+                document.getElementById("err3").innerHTML = "";
+            }
+            if (user != "" && pwd != "" && check) {
+                alert("Đã Đăng Kí Thành Công!")
+            }
+        }
+    </script>
+</body>
+
+</html>
